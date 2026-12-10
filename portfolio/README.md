@@ -1,3 +1,7 @@
+# Portfolio made with React + Vite 
+This is my first React project and will keep improving it 
+- 12/10/2026 Hard coded everything and will continue so on 
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
