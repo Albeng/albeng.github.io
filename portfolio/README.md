@@ -2,8 +2,11 @@
 This is my first React project and will keep improving it 
 - 12/10/2026 Hard coded everything and will continue so on 
 
-# React + Vite
+## Deployment
 
+GitHub Actions builds this app from `portfolio/` and deploys it to GitHub Pages when changes are pushed to `main`. In the repository's **Settings → Pages**, set the source to **GitHub Actions**.
+
+# React + Vite
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
 Currently, two official plugins are available:
