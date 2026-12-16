@@ -3,6 +3,17 @@ import './App.css'
 
 const projects = [
   {
+    id: 4,
+    title: 'PrimePOS — Cloud POS System',
+    description: 'A multi-tenant point-of-sale application for small businesses, with owner and staff accounts, inventory, sales tracking, shift management, and lifetime licensing. Available on Windows, Android, and the web.',
+    tags: ['JavaScript', 'Node.js', 'Express', 'Electron', 'Android'],
+    live: 'https://primepos-backend-production.up.railway.app/',
+    liveLabel: 'Open App',
+    code: null,
+    image: `${import.meta.env.BASE_URL}images/primepos-cover.webp`,
+    alt: 'Illustrative PrimePOS product mockup showing desktop and mobile checkout',
+  },
+  {
     id: 1,
     title: 'JavaScript Calculator',
     description: 'A clean calculator built with HTML, CSS, and JavaScript. Supports basic arithmetic operations with a simple, intuitive interface.',
@@ -135,7 +146,7 @@ function App() {
             {projects.map((project) => (
               <article key={project.id} className="project-card">
                 <div className="project-image">
-                  <img src={project.image} alt={`${project.title} screenshot`} />
+                  <img src={project.image} alt={project.alt || `${project.title} screenshot`} />
                 </div>
                 <div className="project-body">
                   <h3>{project.title}</h3>
@@ -152,16 +163,18 @@ function App() {
                       rel="noopener noreferrer"
                       className="btn btn-primary"
                     >
-                      Live Demo
+                      {project.liveLabel || "Live Demo"}
                     </a>
-                    <a
-                      href={project.code}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="btn btn-outline"
-                    >
-                      Code
-                    </a>
+                    {project.code && (
+                      <a
+                        href={project.code}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="btn btn-outline"
+                      >
+                        Code
+                      </a>
+                    )}
                   </div>
                 </div>
               </article>
