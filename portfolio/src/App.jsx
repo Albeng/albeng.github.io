@@ -7,7 +7,7 @@ const projects = [
     title: 'PrimePOS — Cloud POS System',
     description: 'A multi-tenant point-of-sale application for small businesses, with owner and staff accounts, inventory, sales tracking, shift management, and lifetime licensing. Available on Windows, Android, and the web.',
     tags: ['JavaScript', 'Node.js', 'Express', 'Electron', 'Android'],
-    live: 'https://primepos-backend-production.up.railway.app/',
+    live: 'https://primeterminal.up.railway.app/',
     liveLabel: 'Open App',
     code: null,
     image: `${import.meta.env.BASE_URL}images/primepos-cover.webp`,
