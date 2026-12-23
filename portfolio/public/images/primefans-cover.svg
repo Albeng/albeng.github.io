@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 825" font-family="Inter, Arial, sans-serif" fill="#f8f8ff" role="img" aria-labelledby="pf-title pf-desc">
+  <title id="pf-title">PrimeFans · Agency dashboard</title>
+  <desc id="pf-desc">Illustration based on 30 days of synthetic sales. Revenue totaled $58,980 across 1,318 sales with $5,966.64 in commissions.</desc>
+  <defs>
+    <linearGradient id="outer" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#b299ff"/><stop offset=".34" stop-color="#7552db"/><stop offset=".66" stop-color="#382e81"/><stop offset="1" stop-color="#6b53b7"/></linearGradient>
+    <linearGradient id="surface" x1="0" x2="0.85" y1="0" y2="1"><stop stop-color="#17162c"/><stop offset=".65" stop-color="#0b0c14"/></linearGradient>
+    <linearGradient id="fill" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#9066ff" stop-opacity=".56"/><stop offset="1" stop-color="#7451ff" stop-opacity=".03"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-30%" width="140%" height="160%"><feGaussianBlur stdDeviation="20"/></filter>
+  </defs>
+  <rect width="1200" height="825" fill="url(#outer)"/>
+  <g fill="none" stroke="#d6caff" stroke-opacity=".24" stroke-width="2">
+    <path d="M-30 290Q100 110 420 -20M-30 340Q110 130 510 -20M630 860Q1070 740 1230 425M740 860Q1090 740 1230 510"/>
+  </g>
+  <rect x="52" y="74" width="1096" height="720" rx="42" fill="#090421" opacity=".7" filter="url(#shadow)"/>
+  <rect x="50" y="49" width="1100" height="727" rx="38" fill="url(#surface)" stroke="#d6caff" stroke-opacity=".55" stroke-width="3"/>
+  <g transform="translate(92,97) scale(1.45)">
+<defs><linearGradient id="p" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c8adff"/><stop offset=".5" stop-color="#9b78ff"/><stop offset="1" stop-color="#6d48fa"/></linearGradient></defs>
+<path d="M9 3h22c9 0 13 5 10 14-2 6-7 9-15 9h-5l-2 8h-8l4-15h12q5 0 6-4t-4-4H7z" fill="url(#p)"/>
+<path d="M6 14h8L8 37H0z" fill="#845cff"/><path d="M18 13h12l-1 4H17zm5 16h11l-1.6 6H21.5z" fill="#b6a0ff"/></g>
+  <text x="170" y="144" font-size="52" font-weight="700" letter-spacing="-2.6">PrimeFans</text>
+  <rect x="713" y="102" width="183" height="49" rx="24" fill="#30264e"/>
+  <text x="804" y="134" text-anchor="middle" fill="#c5afff" font-size="22" font-weight="600">Sample data</text>
+  <g stroke="#c4c6d7" stroke-width="2.5" stroke-linecap="round" fill="none"><rect x="925" y="115" width="25" height="24" rx="4"/><path d="M926 123h23m-17-12v8m11-8v8"/></g>
+  <text x="962" y="135" fill="#dbdcea" font-size="23">Last 30 days</text>
+  <g fill="#191b2b" stroke="#303349" stroke-width="1.7">
+    <rect x="90" y="190" width="328" height="152" rx="20"/>
+    <rect x="436" y="190" width="328" height="152" rx="20"/>
+    <rect x="782" y="190" width="328" height="152" rx="20"/>
+    <rect x="90" y="362" width="632" height="370" rx="20"/>
+    <rect x="740" y="362" width="370" height="370" rx="20"/>
+  </g>
+  <g transform="translate(114,190)">
+    <circle cx="7" cy="40" r="7" fill="#a485ff"/>
+    <text x="26" y="48" fill="#c6c7de" font-size="24" font-weight="500">Total revenue</text>
+    <text x="0" y="111" font-size="39" font-weight="700" letter-spacing="-1">$58,980</text>
+    <path d="M173 119C175.6 118.7 178.2 119.3 180.9 117.4C183.5 115.5 186.1 108.3 188.7 107.5C191.3 106.7 194 112.2 196.6 112.6C199.2 113 201.8 111.4 204.4 109.8C207 108.3 209.7 104.1 212.3 103.3C214.9 102.5 217.5 106.8 220.1 104.9C222.8 102.9 225.4 90.9 228 91.5C230.6 92.2 233.2 105.3 235.9 108.7C238.5 112 241.1 113.1 243.7 111.6C246.3 110.2 249 102.8 251.6 100.1C254.2 97.4 256.8 97.4 259.4 95.5C262 93.6 264.7 90.2 267.3 88.6C269.9 86.9 272.5 86.8 275.1 85.4C277.8 83.9 280.4 80.9 283 80" stroke="#a485ff" stroke-width="4" stroke-linecap="round" fill="none"/>
+  </g>
+  <g transform="translate(460,190)">
+    <circle cx="7" cy="40" r="7" fill="#51d6a2"/>
+    <text x="26" y="48" fill="#c6c7de" font-size="24" font-weight="500">Total sales</text>
+    <text x="0" y="111" font-size="39" font-weight="700" letter-spacing="-1">1,318</text>
+    <path d="M173 115.2C175.6 115.8 178.2 119.2 180.9 119C183.5 118.8 186.1 114.4 188.7 114.1C191.3 113.9 194 118.5 196.6 117.4C199.2 116.3 201.8 108.3 204.4 107.6C207 106.9 209.7 112 212.3 113C214.9 114 217.5 114.7 220.1 113.6C222.8 112.5 225.4 107.9 228 106.5C230.6 105.2 233.2 105.4 235.9 105.5C238.5 105.5 241.1 106.6 243.7 107.1C246.3 107.5 249 110.1 251.6 108.2C254.2 106.3 256.8 96.4 259.4 95.7C262 95 264.7 104.6 267.3 103.8C269.9 103 272.5 94.8 275.1 90.8C277.8 86.9 280.4 81.8 283 80" stroke="#51d6a2" stroke-width="4" stroke-linecap="round" fill="none"/>
+  </g>
+  <g transform="translate(806,190)">
+    <circle cx="7" cy="40" r="7" fill="#ff9bbd"/>
+    <text x="26" y="48" fill="#c6c7de" font-size="24" font-weight="500">Commissions</text>
+    <text x="0" y="111" font-size="39" font-weight="700" letter-spacing="-1">$5,966.64</text>
+    <path d="M203 119C204.9 118.7 206.8 119 208.7 117.3C210.6 115.6 212.5 109.4 214.4 108.7C216.3 108 218.2 112.9 220.1 113.3C222 113.6 224 112.5 225.9 110.9C227.8 109.3 229.7 104.4 231.6 103.5C233.5 102.5 235.4 107.2 237.3 105.1C239.2 103 241.1 90.3 243 90.8C244.9 91.2 246.8 104.6 248.7 107.9C250.6 111.2 252.5 111.6 254.4 110.5C256.3 109.3 258.2 103.5 260.1 101C262 98.6 264 98 265.9 95.8C267.8 93.6 269.7 89.4 271.6 88C273.5 86.5 275.4 88.7 277.3 87.3C279.2 86 281.1 81.2 283 80" stroke="#ff9bbd" stroke-width="4" stroke-linecap="round" fill="none"/>
+  </g>
+  <g font-size="26" font-weight="600"><text x="118" y="411">Revenue overview</text><text x="768" y="411">Revenue sources</text></g>
+  <g font-size="18" fill="#afb4d0">
+    <path d="M172 672.0h518" stroke="#393c51" stroke-dasharray="6 7" stroke-width="1.5"/><text x="155" y="678.0" text-anchor="end">$0</text>
+    <path d="M172 613.1h518" stroke="#393c51" stroke-dasharray="6 7" stroke-width="1.5"/><text x="155" y="619.1" text-anchor="end">$1k</text>
+    <path d="M172 554.3h518" stroke="#393c51" stroke-dasharray="6 7" stroke-width="1.5"/><text x="155" y="560.3" text-anchor="end">$2k</text>
+    <path d="M172 495.4h518" stroke="#393c51" stroke-dasharray="6 7" stroke-width="1.5"/><text x="155" y="501.4" text-anchor="end">$3k</text>
+    <text x="172" y="705">Day 1</text><text x="432" y="705" text-anchor="middle">Day 15</text><text x="690" y="705" text-anchor="end">Day 30</text>
+  </g>
+  <path d="M172 617.9C178 615.5 183.9 604.8 189.9 603.7C195.8 602.6 201.8 612.2 207.7 611.4C213.7 610.6 219.6 608 225.6 599C231.5 590 237.5 562.1 243.4 557.2C249.4 552.3 255.4 564.2 261.3 569.6C267.3 575 273.2 587 279.2 589.6C285.1 592.2 291.1 583.7 297 584.9C303 586.1 308.9 598 314.9 596.7C320.9 595.3 326.8 585.2 332.8 576.7C338.7 568.1 344.7 548.7 350.6 545.5C356.6 542.2 362.5 553.3 368.5 557.2C374.4 561.2 380.4 568.2 386.3 569C392.3 569.8 398.3 568.7 404.2 561.9C410.2 555.2 416.1 535 422.1 528.4C428 521.8 434 517.2 439.9 522.5C445.9 527.8 451.8 551.7 457.8 560.2C463.7 568.6 469.7 572.5 475.7 573.1C481.6 573.7 487.6 562.2 493.5 563.7C499.5 565.2 505.4 581.3 511.4 581.9C517.3 582.6 523.3 573.5 529.2 567.8C535.2 562.1 541.1 556.4 547.1 547.8C553.1 539.2 559 518.3 565 516C570.9 513.8 576.9 530.1 582.8 534.3C588.8 538.5 594.7 544.8 600.7 541.3C606.6 537.9 612.6 523 618.6 513.7C624.5 504.4 630.5 487 636.4 485.4C642.4 483.9 648.3 498.6 654.3 504.3C660.2 509.9 666.2 522.2 672.1 519.6C678.1 516.9 684 493.6 690 488.4V672H172Z" fill="url(#fill)"/>
+  <path d="M172 617.9C178 615.5 183.9 604.8 189.9 603.7C195.8 602.6 201.8 612.2 207.7 611.4C213.7 610.6 219.6 608 225.6 599C231.5 590 237.5 562.1 243.4 557.2C249.4 552.3 255.4 564.2 261.3 569.6C267.3 575 273.2 587 279.2 589.6C285.1 592.2 291.1 583.7 297 584.9C303 586.1 308.9 598 314.9 596.7C320.9 595.3 326.8 585.2 332.8 576.7C338.7 568.1 344.7 548.7 350.6 545.5C356.6 542.2 362.5 553.3 368.5 557.2C374.4 561.2 380.4 568.2 386.3 569C392.3 569.8 398.3 568.7 404.2 561.9C410.2 555.2 416.1 535 422.1 528.4C428 521.8 434 517.2 439.9 522.5C445.9 527.8 451.8 551.7 457.8 560.2C463.7 568.6 469.7 572.5 475.7 573.1C481.6 573.7 487.6 562.2 493.5 563.7C499.5 565.2 505.4 581.3 511.4 581.9C517.3 582.6 523.3 573.5 529.2 567.8C535.2 562.1 541.1 556.4 547.1 547.8C553.1 539.2 559 518.3 565 516C570.9 513.8 576.9 530.1 582.8 534.3C588.8 538.5 594.7 544.8 600.7 541.3C606.6 537.9 612.6 523 618.6 513.7C624.5 504.4 630.5 487 636.4 485.4C642.4 483.9 648.3 498.6 654.3 504.3C660.2 509.9 666.2 522.2 672.1 519.6C678.1 516.9 684 493.6 690 488.4" fill="none" stroke="#a28aff" stroke-width="6.5" stroke-linecap="round"/>
+  <circle cx="690" cy="488.4" r="12" fill="#ac91ff" fill-opacity=".35"/><circle cx="690" cy="488.4" r="6" fill="#d7cbff"/>
+  <g fill="none" stroke-width="24" transform="rotate(-90 925 513)">
+    <circle cx="925" cy="513" r="74" stroke="#a485ff" stroke-dasharray="202.9 465.0" stroke-dashoffset="0.0"/>
+    <circle cx="925" cy="513" r="74" stroke="#51d6a2" stroke-dasharray="124.1 465.0" stroke-dashoffset="-206.9"/>
+    <circle cx="925" cy="513" r="74" stroke="#6fb8ff" stroke-dasharray="87.1 465.0" stroke-dashoffset="-335.1"/>
+    <circle cx="925" cy="513" r="74" stroke="#ff9bbd" stroke-dasharray="34.8 465.0" stroke-dashoffset="-426.2"/>
+  </g>
+  <text x="925" y="520" font-size="22" font-weight="600" text-anchor="middle">Revenue</text>
+  <g font-size="19" fill="#d9daed">
+    <circle cx="765" cy="627" r="6" fill="#a485ff"/><text x="779" y="633">Subscriptions</text><text x="779" y="656" font-weight="600">44.5%</text>
+    <circle cx="946" cy="627" r="6" fill="#51d6a2"/><text x="960" y="633">Tips</text><text x="960" y="656" font-weight="600">27.6%</text>
+    <circle cx="765" cy="681" r="6" fill="#6fb8ff"/><text x="779" y="687">Messages</text><text x="779" y="710" font-weight="600">19.6%</text>
+    <circle cx="946" cy="681" r="6" fill="#ff9bbd"/><text x="960" y="687">Other</text><text x="960" y="710" font-weight="600">8.3%</text>
+  </g>
+</svg>

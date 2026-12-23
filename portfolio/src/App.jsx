@@ -3,7 +3,20 @@ import './App.css'
 
 const projects = [
   {
+    id: 5,
+    featured: true,
+    title: 'PrimeFans — Creator Agency CRM',
+    description: 'A full-stack CRM for creator agencies. Managers assign staff, track shifts and compare revenue by creator. Each sale stores the commission rate in effect when the team logged it.',
+    tags: ['React', 'TypeScript', 'Tailwind CSS', 'Supabase', 'PostgreSQL'],
+    live: `${import.meta.env.BASE_URL}projects/primefans.html`,
+    liveLabel: 'View Case Study',
+    code: null,
+    image: `${import.meta.env.BASE_URL}images/primefans-cover.svg`,
+    alt: 'PrimeFans dashboard illustration with sample sales, commissions and a 30-day revenue chart',
+  },
+  {
     id: 4,
+    featured: true,
     title: 'PrimePOS — Cloud POS System',
     description: 'A multi-tenant point-of-sale application for small businesses, with owner and staff accounts, inventory, sales tracking, shift management, and lifetime licensing. Available on Windows, Android, and the web.',
     tags: ['JavaScript', 'Node.js', 'Express', 'Electron', 'Android'],
@@ -79,6 +92,10 @@ function App() {
       setActiveSection(current)
     }
 
+    // A case-study link can reach the page before React mounts the target.
+    const target = document.getElementById(window.location.hash.slice(1))
+    target?.scrollIntoView({ behavior: 'instant' })
+    handleScroll()
     window.addEventListener('scroll', handleScroll)
     return () => window.removeEventListener('scroll', handleScroll)
   }, [])
@@ -144,7 +161,7 @@ function App() {
           <h2 className="section-title">My <span>Projects</span></h2>
           <div className="projects-grid">
             {projects.map((project) => (
-              <article key={project.id} className="project-card">
+              <article key={project.id} className={project.featured ? "project-card featured" : "project-card"}>
                 <div className="project-image">
                   <img src={project.image} alt={project.alt || `${project.title} screenshot`} />
                 </div>
