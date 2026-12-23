@@ -26,33 +26,6 @@ const projects = [
     image: `${import.meta.env.BASE_URL}images/primepos-cover.webp`,
     alt: 'Illustrative PrimePOS product mockup showing desktop and mobile checkout',
   },
-  {
-    id: 1,
-    title: 'JavaScript Calculator',
-    description: 'A clean calculator built with HTML, CSS, and JavaScript. Supports basic arithmetic operations with a simple, intuitive interface.',
-    tags: ['HTML', 'CSS', 'JavaScript'],
-    live: 'https://albeng.github.io/JS-Calculator/',
-    code: 'https://github.com/albeng',
-    image: 'https://images.unsplash.com/photo-1587145820266-a5151ecd9b0b?auto=format&fit=crop&w=800&q=80',
-  },
-  {
-    id: 2,
-    title: 'Rock Paper Scissors',
-    description: 'Classic game built from scratch. Tracks player and computer scores with a clean UI and instant feedback.',
-    tags: ['HTML', 'CSS', 'JavaScript'],
-    live: 'https://albeng.github.io/RPS-Project/',
-    code: 'https://github.com/albeng',
-    image: 'https://images.unsplash.com/photo-1611996575749-79a3a250f948?auto=format&fit=crop&w=800&q=80',
-  },
-  {
-    id: 3,
-    title: 'Library App',
-    description: 'A simple library application that lets you add, display, and manage books. Built with pure HTML, CSS, and JavaScript.',
-    tags: ['HTML', 'CSS', 'JavaScript'],
-    live: 'https://albeng.github.io/Library-app/',
-    code: 'https://github.com/albeng',
-    image: 'https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=80',
-  },
 ]
 
 const services = [
@@ -68,8 +41,8 @@ const services = [
   },
   {
     icon: '🖥️',
-    title: 'Front-end Development',
-    description: 'Turning designs into interactive experiences. Creating smooth interfaces and functional components that users enjoy.',
+    title: 'Full Stack Development',
+    description: 'I connect React interfaces to APIs and databases so teams can manage accounts, track sales, and run reports.',
   },
 ]
 
@@ -126,10 +99,10 @@ function App() {
             <span className="hero-label">Hello, I'm</span>
             <h1>Alvin Alvaro</h1>
             <p className="hero-subtitle">
-              Front-end <span>Web Developer</span>
+              Full Stack <span>Web Developer</span>
             </p>
             <p className="hero-tagline">
-              I build clean, responsive, and user-friendly websites with modern HTML, CSS, and JavaScript.
+              I build sales dashboards and business tools with React, Node.js, and PostgreSQL.
             </p>
             <div className="hero-actions">
               <a href="#projects" className="btn btn-primary">View Projects</a>
