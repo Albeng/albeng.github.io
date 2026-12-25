@@ -3,8 +3,18 @@ import './App.css'
 
 const projects = [
   {
+    id: 6,
+    title: 'Primefy — Streetwear Store',
+    description: 'A responsive storefront demo for a streetwear brand. Shoppers can search the collection, choose a size and save favorites. The browser keeps their wishlist and shopping bag between visits.',
+    tags: ['HTML', 'CSS', 'JavaScript', 'Local Storage'],
+    live: 'https://albeng.github.io/Primefy/',
+    liveLabel: 'Live Demo',
+    code: 'https://github.com/Albeng/Primefy',
+    image: `${import.meta.env.BASE_URL}images/primefy-cover.webp`,
+    alt: 'Primefy storefront with the Off Duty collection and four new arrivals',
+  },
+  {
     id: 5,
-    featured: true,
     title: 'PrimeFans — Creator Agency CRM',
     description: 'A full-stack CRM for creator agencies. Managers assign staff, track shifts and compare revenue by creator. Each sale stores the commission rate in effect when the team logged it.',
     tags: ['React', 'TypeScript', 'Tailwind CSS', 'Supabase', 'PostgreSQL'],
@@ -16,7 +26,6 @@ const projects = [
   },
   {
     id: 4,
-    featured: true,
     title: 'PrimePOS — Cloud POS System',
     description: 'A multi-tenant point-of-sale application for small businesses, with owner and staff accounts, inventory, sales tracking, shift management, and lifetime licensing. Available on Windows, Android, and the web.',
     tags: ['JavaScript', 'Node.js', 'Express', 'Electron', 'Android'],
